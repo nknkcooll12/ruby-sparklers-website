@@ -12,17 +12,15 @@
   "whatsapp": "9677052733",
   "email": "rubysparklersfactory@gmail.com",
   "address": "No. 2/28, Kammavar Kalyana Mandaba Complex Inside, Kamak Road, Sivakasi - 626189, Tamil Nadu",
-  "map_link": "https://www.google.com/maps/search/?api=1&query=Kamak+Road+Sivakasi+626189",
+  "map_link": "https://maps.app.goo.gl/yWZ2ma32BVPufEKa7",
   "hours": "Monday to Saturday. Closed on Sundays and government holidays.",
   "notice": "This website only displays the products we manufacture. We do not sell fireworks online.",
   "certifications": [
     {
-      "name": "CSIR-NEERI Certified Green Crackers",
-      "image": "images/certs/green-crackers-logo.png"
+      "name": "CSIR-NEERI Certified Green Crackers"
     },
     {
-      "name": "PESO Registered",
-      "image": ""
+      "name": "PESO Registered"
     }
   ]
 }
