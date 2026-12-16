@@ -1,0 +1,61 @@
+# Pages CMS settings: lets the owner edit products and company details
+# with simple forms at https://app.pagescms.org (sign in with GitHub).
+media:
+  input: images/products
+  output: images/products
+
+content:
+  - name: products
+    label: Products
+    type: file
+    path: data/products.json
+    format: json
+    fields:
+      - name: categories
+        label: Product groups (filter buttons)
+        type: string
+        list: true
+      - name: products
+        label: Products
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Product name, type: string, required: true }
+          - { name: category, label: Product group, type: string, description: "Must match one of the product groups above" }
+          - { name: size, label: Size, type: string, description: "Example: 15 cm" }
+          - { name: codes, label: Code, type: string, description: "Example: 401 - 405" }
+          - { name: varieties, label: Varieties, type: string, list: true }
+          - { name: packing, label: Packing, type: string }
+          - { name: description, label: Short description, type: text }
+          - { name: image, label: Main photo, type: image }
+          - { name: more_images, label: More photos, type: image, list: true }
+          - { name: new, label: Show NEW badge, type: boolean }
+          - { name: featured, label: Show in top banner, type: boolean }
+          - { name: hidden, label: Hide from website, type: boolean }
+
+  - name: company
+    label: Company details
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - { name: company_name, label: Company name, type: string }
+      - { name: brand, label: Brand, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: motto, label: Motto, type: string }
+      - { name: about, label: About us text, type: text }
+      - { name: office_phone, label: Office phone, type: string }
+      - { name: mobiles, label: Mobile numbers, type: string, list: true }
+      - { name: whatsapp, label: WhatsApp number (10 digits), type: string }
+      - { name: email, label: Email, type: string }
+      - { name: address, label: Address, type: text }
+      - { name: map_link, label: Google Maps link, type: string }
+      - { name: hours, label: Business hours (leave empty to hide), type: string }
+      - { name: notice, label: Footer notice, type: string }
+      - name: certifications
+        label: Certification logos
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: image, label: Logo, type: image }

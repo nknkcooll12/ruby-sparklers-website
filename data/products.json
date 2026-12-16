@@ -1,0 +1,259 @@
+{
+  "categories": [
+    "Regular Sparklers",
+    "UV Print Boxes & Tubes",
+    "Rotating Sparklers",
+    "Fancy & Gift Packs"
+  ],
+  "products": [
+    {
+      "name": "7 cm Baby Angel",
+      "category": "Regular Sparklers",
+      "size": "7 cm",
+      "codes": "101 - 104",
+      "varieties": [
+        "Electric",
+        "Colour",
+        "Green",
+        "Red"
+      ],
+      "packing": "Master carton of 150 boxes",
+      "description": "Short, gentle sparklers made for children. Bright cartoon box designs in four sparkle colours.",
+      "image": "images/products/7cm-baby-angel.jpg",
+      "more_images": [
+        "images/products/7cm-baby-angel-carton.jpg"
+      ],
+      "new": false,
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "name": "10 cm Action Star",
+      "category": "Regular Sparklers",
+      "size": "10 cm",
+      "codes": "201 - 205",
+      "varieties": [
+        "Electric",
+        "Colour",
+        "Green",
+        "Red",
+        "Blue"
+      ],
+      "packing": "Master carton of 100 boxes",
+      "description": "Popular 10 cm sparklers in five varieties, packed in colourful boxes for the whole family.",
+      "image": "images/products/10cm-action-star.jpg",
+      "more_images": [
+        "images/products/10cm-action-star-carton.jpg"
+      ],
+      "new": false,
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "name": "12 cm High Wind",
+      "category": "Regular Sparklers",
+      "size": "12 cm",
+      "codes": "301 - 304",
+      "varieties": [
+        "Electric",
+        "Colour",
+        "Green",
+        "Red"
+      ],
+      "packing": "Master carton of 100 boxes",
+      "description": "Longer burning 12 cm sparklers with a strong, steady sparkle.",
+      "image": "images/products/12cm-high-wind.jpg",
+      "more_images": [
+        "images/products/12cm-high-wind-carton.jpg"
+      ],
+      "new": false,
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "name": "15 cm Grand Master",
+      "category": "Regular Sparklers",
+      "size": "15 cm",
+      "codes": "401 - 405",
+      "varieties": [
+        "Electric",
+        "Colour",
+        "Green",
+        "Red",
+        "Blue"
+      ],
+      "packing": "Master carton of 100 boxes",
+      "description": "Our 15 cm range in five colours, a favourite for Diwali and family celebrations.",
+      "image": "images/products/15cm-grand-master.jpg",
+      "more_images": [
+        "images/products/15cm-grand-master-carton.jpg"
+      ],
+      "new": false,
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "name": "30 cm Night Angel",
+      "category": "Regular Sparklers",
+      "size": "30 cm",
+      "codes": "501 - 505",
+      "varieties": [
+        "Electric",
+        "Colour",
+        "Green",
+        "Red",
+        "Blue"
+      ],
+      "packing": "Master carton of 100 boxes",
+      "description": "Long 30 cm sparklers that burn longer, great for weddings and photos.",
+      "image": "images/products/30cm-night-angel.jpg",
+      "more_images": [
+        "images/products/30cm-night-angel-carton.jpg"
+      ],
+      "new": false,
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "name": "15 cm UV Print Box",
+      "category": "UV Print Boxes & Tubes",
+      "size": "15 cm",
+      "codes": "451 - 454",
+      "varieties": [
+        "Electric",
+        "Colour",
+        "Green",
+        "Red"
+      ],
+      "packing": "Bundle packing",
+      "description": "Premium 15 cm sparklers in glossy UV printed boxes.",
+      "image": "images/products/15cm-uv-print-box.jpg",
+      "more_images": [],
+      "new": false,
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "name": "30 cm UV Print Box",
+      "category": "UV Print Boxes & Tubes",
+      "size": "30 cm",
+      "codes": "551 - 554, 708",
+      "varieties": [
+        "Electric",
+        "Colour",
+        "Green",
+        "Red",
+        "Multi Mix 3 in 1"
+      ],
+      "packing": "Bundle packing",
+      "description": "Premium 30 cm sparklers in glossy UV printed boxes, including a Multi Mix pack.",
+      "image": "images/products/30cm-uv-print-box.jpg",
+      "more_images": [],
+      "new": false,
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "name": "55 cm UV Tube (5 pieces)",
+      "category": "UV Print Boxes & Tubes",
+      "size": "55 cm",
+      "codes": "601 - 602",
+      "varieties": [
+        "Electric",
+        "Colour",
+        "Multi Mix 3 in 1"
+      ],
+      "packing": "5 sparklers per tube, 25 tubes per bundle",
+      "description": "Extra long 55 cm sparklers packed in round printed tubes.",
+      "image": "images/products/55cm-uv-tube.jpg",
+      "more_images": [],
+      "new": false,
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "name": "55 cm Electric UV Box",
+      "category": "UV Print Boxes & Tubes",
+      "size": "55 cm",
+      "codes": "651",
+      "varieties": [
+        "Electric"
+      ],
+      "packing": "30 boxes per bundle",
+      "description": "55 cm electric sparklers in a slim UV printed box.",
+      "image": "images/products/55cm-electric-uv-box.jpg",
+      "more_images": [],
+      "new": false,
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "name": "100 cm Giant Electric UV Box",
+      "category": "UV Print Boxes & Tubes",
+      "size": "100 cm",
+      "codes": "701",
+      "varieties": [
+        "Electric"
+      ],
+      "packing": "30 boxes per bundle",
+      "description": "Our biggest sparkler. One metre long for grand celebrations.",
+      "image": "images/products/100cm-giant-uv-box.jpg",
+      "more_images": [],
+      "new": false,
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "name": "Rotating Sparklers",
+      "category": "Rotating Sparklers",
+      "size": "UV box",
+      "codes": "703 - 704",
+      "varieties": [
+        "Rotating Wonder",
+        "Rang Ka Ring",
+        "Green Galat",
+        "Magic Spring"
+      ],
+      "packing": "25 boxes per bundle",
+      "description": "Sparklers that spin and swirl as they burn, in four fun designs.",
+      "image": "images/products/rotating-sparklers.jpg",
+      "more_images": [],
+      "new": false,
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "name": "Sweet Heart 3 in 1",
+      "category": "Fancy & Gift Packs",
+      "size": "UV box",
+      "codes": "705",
+      "varieties": [
+        "Heart shaped sparklers"
+      ],
+      "packing": "30 boxes per bundle",
+      "description": "Heart shaped sparklers, perfect for weddings, anniversaries and birthdays.",
+      "image": "images/products/sweet-heart-3in1.jpg",
+      "more_images": [],
+      "new": false,
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "name": "5 in 1 Packs: Fantasy and Platinum",
+      "category": "Fancy & Gift Packs",
+      "size": "10, 12 and 15 cm",
+      "codes": "706 - 707",
+      "varieties": [
+        "Fantasy 5 in 1 (10, 12 and 15 cm)",
+        "Platinum 5 in 1 (15 cm)"
+      ],
+      "packing": "25 boxes per bundle",
+      "description": "Five sparkler varieties together in one gift pack. Fantasy 5 in 1 comes in 10 cm, 12 cm and 15 cm sizes.",
+      "image": "images/products/5in1-fantasy-platinum.jpg",
+      "more_images": [],
+      "new": false,
+      "featured": false,
+      "hidden": false
+    }
+  ]
+}

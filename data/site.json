@@ -1,0 +1,28 @@
+{
+  "company_name": "Ruby Sparklers",
+  "brand": "Twin Eagle Trade Mark",
+  "tagline": "Manufacturers of export oriented super quality fancy sparklers",
+  "motto": "Any where, any time. Quality, trust and perfection in all ways.",
+  "about": "Ruby Sparklers is a sparkler manufacturer in Sivakasi, Tamil Nadu, the fireworks capital of India. Under our Twin Eagle trade mark we make a full range of sparklers, from 7 cm sparklers for children to 100 cm giant sparklers, plus UV print boxes, rotating sparklers and fancy gift packs. Every box is made with care for bright, even sparks and safe, strong packing.",
+  "office_phone": "(04562) 272787",
+  "mobiles": [
+    "94432 56234",
+    "96770 52733"
+  ],
+  "whatsapp": "9677052733",
+  "email": "rubysparklersfactory@gmail.com",
+  "address": "No. 2/28, Kammavar Kalyana Mandaba Complex Inside, Kamak Road, Sivakasi - 626189, Tamil Nadu",
+  "map_link": "https://www.google.com/maps/search/?api=1&query=Kamak+Road+Sivakasi+626189",
+  "hours": "Monday to Saturday. Closed on Sundays and government holidays.",
+  "notice": "This website only displays the products we manufacture. We do not sell fireworks online.",
+  "certifications": [
+    {
+      "name": "CSIR-NEERI Certified Green Crackers",
+      "image": "images/certs/green-crackers-logo.png"
+    },
+    {
+      "name": "PESO Registered",
+      "image": ""
+    }
+  ]
+}
