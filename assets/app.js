@@ -4,6 +4,14 @@
     fetch('data/products.json').then(r => r.json())
   ]);
   const products = (data.products || []).filter(p => !p.hidden);
+  // Same page addresses as tools/build.mjs (products/<name>/)
+  const used = new Set();
+  products.forEach(p => {
+    const slug = String(p.name).toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'product';
+    let s = slug, n = 2;
+    while (used.has(s)) s = `${slug}-${n++}`;
+    used.add(s); p.url = `products/${s}/`;
+  });
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
   // Company details
@@ -81,7 +89,7 @@
         ${p.new ? '<span class="badge">NEW</span>' : ''}
         <div class="pic"><img loading="lazy" src="${esc(p.image)}" alt="${esc(p.name)}"></div>
         <div class="info">
-          <h3>${esc(p.name)}</h3>
+          <h3><a href="${p.url}">${esc(p.name)}</a></h3>
           <p class="meta">${esc(p.size)}${p.codes ? ' · Code ' + esc(p.codes) : ''}</p>
           <div class="tags">${(p.varieties || []).map(v => `<span class="tag">${esc(v)}</span>`).join('')}</div>
         </div>
@@ -94,6 +102,8 @@
   const body = document.getElementById('modalBody');
   grid.addEventListener('click', e => {
     const c = e.target.closest('.card'); if (!c) return;
+    if (e.target.closest('a') && (e.ctrlKey || e.metaKey || e.shiftKey || e.button)) return;
+    e.preventDefault();
     const p = products[c.dataset.i];
     const pics = [p.image, ...(p.more_images || [])].filter(Boolean);
     body.innerHTML = `
@@ -111,6 +121,7 @@
           ${p.packing ? `<dt>Packing</dt><dd>${esc(p.packing)}</dd>` : ''}
           <dt>Category</dt><dd>${esc(p.category)}</dd>
         </dl>
+        <a class="m-link" href="${p.url}">Open product page ›</a>
       </div>`;
     modal.hidden = false;
   });

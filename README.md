@@ -31,3 +31,10 @@ The live website updates by itself about one minute after you click Save.
 * Use a clear photo of the box on a plain white background.
 * Landscape (wider than tall) photos look best. About 1200 pixels wide is enough.
 * Name files simply, for example `15cm-grand-master.jpg`.
+
+## Search engines (SEO)
+
+`tools/build.mjs` turns `data/products.json` and `data/site.json` into plain HTML that Google can read without JavaScript:
+the product list and company details on the home page, one page per product under `products/`, structured data,
+`sitemap.xml` and `robots.txt`. A GitHub Action (`.github/workflows/build.yml`) runs it after every edit, including edits
+made in Pages CMS, so nothing needs to be done by hand. To run it yourself: `node tools/build.mjs`.
