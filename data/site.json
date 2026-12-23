@@ -17,7 +17,8 @@
   "notice": "This website only displays the products we manufacture. We do not sell fireworks online.",
   "certifications": [
     {
-      "name": "CSIR-NEERI Certified Green Crackers"
+      "name": "CSIR-NEERI Certified Green Crackers",
+      "image": "images/certs/green-crackers-logo.png"
     },
     {
       "name": "PESO Registered"
