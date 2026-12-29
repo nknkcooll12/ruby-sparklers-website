@@ -17,8 +17,10 @@
         "Green",
         "Red"
       ],
+      "pieces": "10 sparklers in each box",
       "packing": "Master carton of 150 boxes",
       "description": "Short, gentle sparklers made for children. Bright cartoon box designs in four sparkle colours.",
+      "details": "Baby Angel is the smallest sparkler we make, about 2.8 inches long. Each box holds 10 sparklers of one variety, and the four varieties each have their own cartoon box: Electric (101), Colour (102), Green (103) and Red (104).\n\nIt gives a short, quick sparkle. An adult should always light it and stay close, and children under 5 should not hold sparklers.",
       "image": "images/products/7cm-baby-angel.jpg",
       "more_images": [
         "images/products/7cm-baby-angel-carton.jpg"
@@ -39,8 +41,10 @@
         "Red",
         "Blue"
       ],
+      "pieces": "10 sparklers in each box",
       "packing": "Master carton of 100 boxes",
       "description": "Popular 10 cm sparklers in five varieties, packed in colourful boxes for the whole family.",
+      "details": "Action Star is our 10 cm sparkler, about 4 inches long. Each box holds 10 sparklers of one variety. The range covers Electric, Colour, Green, Red and Blue, so a family can choose golden sparks or a colour.\n\nThe master carton shows our eagle character and holds 100 boxes.",
       "image": "images/products/10cm-action-star.jpg",
       "more_images": [
         "images/products/10cm-action-star-carton.jpg"
@@ -60,8 +64,10 @@
         "Green",
         "Red"
       ],
+      "pieces": "10 sparklers in each box",
       "packing": "Master carton of 100 boxes",
       "description": "Longer burning 12 cm sparklers with a strong, steady sparkle.",
+      "details": "High Wind sits between our 10 cm and 15 cm ranges, at about 4.7 inches long. Each box holds 10 sparklers of one variety: Electric (301), Colour (302), Green (303) or Red (304).\n\nChoose it when you want a little more sparkle time than a 10 cm sparkler, in a box that is still small and easy to carry.",
       "image": "images/products/12cm-high-wind.jpg",
       "more_images": [
         "images/products/12cm-high-wind-carton.jpg"
@@ -82,8 +88,10 @@
         "Red",
         "Blue"
       ],
+      "pieces": "10 sparklers in each box",
       "packing": "Master carton of 100 boxes",
       "description": "Our 15 cm range in five colours, a favourite for Diwali and family celebrations.",
+      "details": "Grand Master is our 15 cm sparkler, about 6 inches long. Each box holds 10 sparklers of one variety. It comes in five varieties: Electric, Colour, Green, Red and Blue.\n\nThe extra length keeps the sparks further from the hand than our smaller sizes. The same 15 cm size is also made in a glossy UV print box, and in our Fantasy and Platinum 5 in 1 packs.",
       "image": "images/products/15cm-grand-master.jpg",
       "more_images": [
         "images/products/15cm-grand-master-carton.jpg"
@@ -106,6 +114,7 @@
       ],
       "packing": "Master carton of 100 boxes",
       "description": "Long 30 cm sparklers that burn longer, great for weddings and photos.",
+      "details": "Night Angel is our 30 cm sparkler, about 12 inches or one foot long. It comes in five varieties: Electric, Colour, Green, Red and Blue.\n\nThis is the size to pick for wedding lines, group photos and drawing shapes in the air, because it burns longer than our 15 cm range. The same 30 cm size is also made in a glossy UV print box.",
       "image": "images/products/30cm-night-angel.jpg",
       "more_images": [
         "images/products/30cm-night-angel-carton.jpg"
@@ -127,6 +136,7 @@
       ],
       "packing": "Bundle packing",
       "description": "Premium 15 cm sparklers in glossy UV printed boxes.",
+      "details": "This is our 15 cm sparkler, about 6 inches long, in a premium box. UV print describes the box: it has a glossy printed finish and a festive design with jewellery and silk sarees.\n\nThere are four varieties, each with its own box colour: Electric, Colour, Green and Red.",
       "image": "images/products/15cm-uv-print-box.jpg",
       "more_images": [],
       "new": false,
@@ -147,6 +157,7 @@
       ],
       "packing": "Bundle packing",
       "description": "Premium 30 cm sparklers in glossy UV printed boxes, including a Multi Mix pack.",
+      "details": "This is our 30 cm sparkler, about one foot long, in a glossy UV printed box with a festive bridal design. It comes in Electric, Colour, Green and Red.\n\nThere is also a Multi Mix 3 in 1 box, which brings three varieties together in one pack. It is a good size for weddings and photos.",
       "image": "images/products/30cm-uv-print-box.jpg",
       "more_images": [],
       "new": false,
@@ -165,6 +176,7 @@
       ],
       "packing": "5 sparklers per tube, 25 tubes per bundle",
       "description": "Extra long 55 cm sparklers packed in round printed tubes.",
+      "details": "These are extra long sparklers, about 21 to 22 inches, packed 5 to a round printed tube. The tube helps protect the long wires.\n\nChoose from Electric, Colour or Multi Mix 3 in 1. Because of the length, give each person plenty of space and hold the sparkler with the arm stretched out.",
       "image": "images/products/55cm-uv-tube.jpg",
       "more_images": [],
       "new": false,
@@ -181,6 +193,7 @@
       ],
       "packing": "30 boxes per bundle",
       "description": "55 cm electric sparklers in a slim UV printed box.",
+      "details": "This is the electric variety of our 55 cm sparkler, about 21 to 22 inches long, in a slim glossy UV printed box. Electric is the classic sparkler with bright golden white sparks.\n\nThe same length is also made in round tubes, in Electric, Colour and Multi Mix 3 in 1.",
       "image": "images/products/55cm-electric-uv-box.jpg",
       "more_images": [],
       "new": false,
@@ -197,6 +210,7 @@
       ],
       "packing": "30 boxes per bundle",
       "description": "Our biggest sparkler. One metre long for grand celebrations.",
+      "details": "The Giant is the longest sparkler we make: 100 cm, which is one metre or a little over 3 feet. It is an electric sparkler, the classic type with bright golden white sparks, and comes in a long UV printed box.\n\nIt is meant for big moments such as a wedding entry or a grand opening. Use it only outdoors, with adults holding it and plenty of clear space around.",
       "image": "images/products/100cm-giant-uv-box.jpg",
       "more_images": [],
       "new": false,
@@ -216,6 +230,7 @@
       ],
       "packing": "25 boxes per bundle",
       "description": "Sparklers that spin and swirl as they burn, in four fun designs.",
+      "details": "Rotating sparklers are different from ordinary straight sparklers, because they spin and swirl as they burn. We make four designs: Rotating Wonder, Rang Ka Ring, Green Galat and Magic Spring.\n\nThe sparks move around more than those of a straight sparkler, so please keep extra distance from people, clothes and anything that can catch fire.",
       "image": "images/products/rotating-sparklers.jpg",
       "more_images": [],
       "new": false,
@@ -232,6 +247,7 @@
       ],
       "packing": "30 boxes per bundle",
       "description": "Heart shaped sparklers, perfect for weddings, anniversaries and birthdays.",
+      "details": "Sweet Heart is a sparkler with its wire shaped like a heart. As it burns, the sparks follow the shape of the heart, which makes it popular for photos.\n\nIt comes in a pink UV printed box and is made for weddings, engagements, anniversaries, birthdays and Valentine's Day.",
       "image": "images/products/sweet-heart-3in1.jpg",
       "more_images": [],
       "new": false,
@@ -249,6 +265,7 @@
       ],
       "packing": "25 boxes per bundle",
       "description": "Five sparkler varieties together in one gift pack. Fantasy 5 in 1 comes in 10 cm, 12 cm and 15 cm sizes.",
+      "details": "Our 5 in 1 packs bring five sparkler varieties together, so one pack gives a full evening of different sparkles. There are two designs.\n\nFantasy 5 in 1 comes in 10 cm, 12 cm and 15 cm. Platinum 5 in 1 comes in 15 cm. Both are flat gift packs that are easy to give to family and friends at Diwali.",
       "image": "images/products/5in1-fantasy-platinum.jpg",
       "more_images": [],
       "new": false,

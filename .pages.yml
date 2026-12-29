@@ -25,12 +25,48 @@ content:
           - { name: size, label: Size, type: string, description: "Example: 15 cm" }
           - { name: codes, label: Code, type: string, description: "Example: 401 - 405" }
           - { name: varieties, label: Varieties, type: string, list: true }
+          - { name: pieces, label: Pieces in each box, type: string, description: "Example: 10 sparklers in each box" }
           - { name: packing, label: Packing, type: string }
           - { name: description, label: Short description, type: text }
+          - { name: details, label: More details (shown on the product page), type: text, description: "Leave an empty line between paragraphs" }
           - { name: image, label: Main photo, type: image }
           - { name: more_images, label: More photos, type: image, list: true }
           - { name: new, label: Show NEW badge, type: boolean }
           - { name: featured, label: Show in top banner, type: boolean }
+          - { name: hidden, label: Hide from website, type: boolean }
+
+  - name: guides
+    label: Guides
+    type: file
+    path: data/guides.json
+    format: json
+    fields:
+      - name: guides
+        label: Guides
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: slug, label: Page address (do not change after publishing), type: string, description: "Example: sparkler-sizes" }
+          - { name: meta, label: Text for Google results (up to 160 letters), type: text }
+          - { name: summary, label: One line summary, type: string }
+          - { name: image, label: Photo, type: image }
+          - { name: date, label: Date first published, type: string, description: "Example: 2026-12-29" }
+          - name: sections
+            label: Sections
+            type: object
+            list: true
+            fields:
+              - { name: heading, label: Heading (empty for the opening text), type: string }
+              - { name: text, label: Text, type: text, description: "Empty line = new paragraph. Start a line with a dash and a space for a list. Link: [words](/guides/sparkler-safety/)" }
+              - { name: show, label: "Extra: type 'size table' to show the size chart", type: string }
+          - name: sources
+            label: Sources
+            type: object
+            list: true
+            fields:
+              - { name: name, label: Name, type: string }
+              - { name: url, label: Link, type: string }
           - { name: hidden, label: Hide from website, type: boolean }
 
   - name: company
