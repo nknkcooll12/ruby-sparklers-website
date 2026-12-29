@@ -11,6 +11,7 @@ It shows the products we manufacture. There is no cart, no prices and no online 
 | `assets/style.css` | Colours and design |
 | `assets/app.js` | Builds the product cards, filters and pop-ups |
 | `data/products.json` | **All products** (name, size, code, varieties, packing, photos) |
+| `data/guides.json` | **Guides** (sizes, types, green crackers, safety, weddings) |
 | `data/site.json` | **Company details** (phone, email, address, about text, certification logos) |
 | `images/products/` | Product photos |
 | `.pages.yml` | Settings for the easy editor (Pages CMS) |
@@ -35,6 +36,6 @@ The live website updates by itself about one minute after you click Save.
 ## Search engines (SEO)
 
 `tools/build.mjs` turns `data/products.json` and `data/site.json` into plain HTML that Google can read without JavaScript:
-the product list and company details on the home page, one page per product under `products/`, structured data,
+the product list and company details on the home page, one page per product under `products/`, one page per guide under `guides/`, structured data,
 `sitemap.xml` and `robots.txt`. A GitHub Action (`.github/workflows/build.yml`) runs it after every edit, including edits
 made in Pages CMS, so nothing needs to be done by hand. To run it yourself: `node tools/build.mjs`.
